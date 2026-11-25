@@ -1,0 +1,63 @@
+{
+  "builds": [
+    {
+      "id": "bld_1795443760543_zrmv",
+      "shareCode": "MBA-QSY02B",
+      "memory": "24 GB",
+      "storage": "1 TB",
+      "finish": "Midnight",
+      "price": 1499,
+      "createdAt": "2026-11-23T14:22:40.543Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord_1795443760741",
+      "orderNumber": "W959046069",
+      "customerName": "Alex Hunter",
+      "email": "alex.hunter@icloud.com",
+      "memory": "24 GB",
+      "storage": "1 TB",
+      "finish": "Midnight",
+      "totalPrice": 1499,
+      "status": "confirmed",
+      "paymentMethod": "Apple Pay",
+      "createdAt": "2026-11-23T14:22:40.741Z"
+    }
+  ],
+  "feedback": [
+    {
+      "id": "fb_seed_1",
+      "name": "Aarav Sharma",
+      "rating": 5,
+      "category": "Product Review",
+      "finish": "Sky Blue",
+      "title": "Silent powerhouse that lasts all day",
+      "message": "Upgraded from an M1 Air to the 13-inch M4 in Sky Blue with 24 GB unified memory. Compiling Next.js builds and running local AI workflows without a single fan noise is surreal, and the battery genuinely gets me through two full workdays.",
+      "helpfulCount": 18,
+      "createdAt": "2026-11-20T10:30:00.000Z"
+    },
+    {
+      "id": "fb_seed_2",
+      "name": "Maya Lin",
+      "rating": 5,
+      "category": "Product Review",
+      "finish": "Midnight",
+      "title": "Liquid Retina & Apple Intelligence feel effortless",
+      "message": "The 13.6-inch display is razor sharp even in bright daylight, and Writing Tools + MagSafe 3 fast charging make this the cleanest everyday laptop I have ever owned.",
+      "helpfulCount": 12,
+      "createdAt": "2026-11-22T15:45:00.000Z"
+    },
+    {
+      "id": "fb_seed_3",
+      "name": "Daniel Brooks",
+      "rating": 4,
+      "category": "Feedback",
+      "finish": "Starlight",
+      "title": "Love the interactive configurator",
+      "message": "The 360-degree finish switcher and Apple Pay preview made choosing between Starlight and Silver super easy. Would love to see a 15-inch toggle in the configurator too!",
+      "helpfulCount": 7,
+      "createdAt": "2026-11-24T09:15:00.000Z"
+    }
+  ]
+}
