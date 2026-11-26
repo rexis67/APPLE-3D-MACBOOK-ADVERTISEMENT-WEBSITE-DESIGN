@@ -264,30 +264,34 @@ export default function EngineeringReveal() {
           return (
             <div
               key={i}
-              className="absolute top-1/2 -translate-y-1/2 left-6 sm:left-12 md:left-20 lg:left-28 max-w-xl z-20 pointer-events-none transition-all duration-200"
+              className="absolute top-1/2 left-6 sm:left-12 md:left-20 lg:left-28 max-w-xl z-20 pointer-events-none transition-all duration-200"
               style={{
                 opacity,
-                transform: `translateY(calc(-50% + ${(1 - opacity) * 24}px))`,
+                transform: `translateY(calc(-50% + ${(1 - opacity) * 28}px))`,
+                filter: `blur(${(1 - opacity) * 4}px)`,
               }}
             >
-              <div className="space-y-4">
-                {/* Eyebrow */}
-                <p className="text-xs sm:text-sm font-semibold tracking-[0.22em] text-[#2997FF] uppercase">
-                  {slide.eyebrow}
-                </p>
+              <div className="space-y-5">
+                {/* Stylish Glass Eyebrow Pill */}
+                <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/[0.06] backdrop-blur-md border border-white/[0.12]">
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#2997FF] animate-pulse" />
+                  <p className="text-[11px] sm:text-xs font-semibold tracking-[0.22em] text-[#f5f5f7] uppercase">
+                    {slide.eyebrow}
+                  </p>
+                </div>
 
-                {/* Massive 64px–80px Apple Keynote Headline */}
+                {/* Massive Metallic Silver Gradient Headline */}
                 <h2
-                  className="text-5xl sm:text-6xl md:text-7xl lg:text-[76px] font-bold text-white tracking-[-0.035em] leading-[0.98] whitespace-pre-line"
+                  className="text-5xl sm:text-6xl md:text-7xl lg:text-[76px] font-bold text-gradient-silver tracking-[-0.035em] leading-[0.98] whitespace-pre-line"
                   style={{
-                    textShadow: "0 4px 30px rgba(0,0,0,0.8)",
+                    filter: "drop-shadow(0 8px 32px rgba(0,0,0,0.85))",
                   }}
                 >
                   {slide.headline}
                 </h2>
 
-                {/* Subtle 1-line subtext */}
-                <p className="text-lg sm:text-xl md:text-2xl text-[#A1A1A6] font-normal tracking-[-0.015em] leading-snug max-w-md pt-2">
+                {/* Accent-bordered Subtext */}
+                <p className="text-lg sm:text-xl md:text-2xl text-[#A1A1A6] font-normal tracking-[-0.015em] leading-snug max-w-md border-l-2 border-[#2997FF]/60 pl-4">
                   {slide.subtext}
                 </p>
 
