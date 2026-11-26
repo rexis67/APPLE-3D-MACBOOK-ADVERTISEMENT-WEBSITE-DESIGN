@@ -271,27 +271,32 @@ export default function EngineeringReveal() {
                 filter: `blur(${(1 - opacity) * 4}px)`,
               }}
             >
-              <div className="space-y-5">
-                {/* Stylish Glass Eyebrow Pill */}
-                <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/[0.06] backdrop-blur-md border border-white/[0.12]">
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#2997FF] animate-pulse" />
-                  <p className="text-[11px] sm:text-xs font-semibold tracking-[0.22em] text-[#f5f5f7] uppercase">
-                    {slide.eyebrow}
-                  </p>
-                </div>
+              <div className="space-y-4">
+                {/* Condensed Poster Eyebrow */}
+                <p
+                  className="text-sm sm:text-base tracking-[0.18em] text-[#2997FF] uppercase"
+                  style={{ fontFamily: "var(--font-poster)" }}
+                >
+                  {slide.eyebrow}
+                </p>
 
-                {/* Massive Metallic Silver Gradient Headline */}
+                {/* Tall Condensed Editorial Poster Headline */}
                 <h2
-                  className="text-5xl sm:text-6xl md:text-7xl lg:text-[76px] font-bold text-gradient-silver tracking-[-0.035em] leading-[0.98] whitespace-pre-line"
+                  className="text-6xl sm:text-7xl md:text-8xl lg:text-[96px] uppercase text-[#f5f5f7] tracking-[0.01em] leading-[0.88] whitespace-pre-line"
                   style={{
-                    filter: "drop-shadow(0 8px 32px rgba(0,0,0,0.85))",
+                    fontFamily: "var(--font-poster)",
+                    textShadow:
+                      "0 6px 0 rgba(0, 113, 227, 0.32), 0 18px 40px rgba(0, 0, 0, 0.9)",
                   }}
                 >
                   {slide.headline}
                 </h2>
 
-                {/* Accent-bordered Subtext */}
-                <p className="text-lg sm:text-xl md:text-2xl text-[#A1A1A6] font-normal tracking-[-0.015em] leading-snug max-w-md border-l-2 border-[#2997FF]/60 pl-4">
+                {/* Editorial Divider */}
+                <div className="w-28 h-[2px] bg-gradient-to-r from-[#2997FF] via-white/40 to-transparent" />
+
+                {/* Subtext */}
+                <p className="text-base sm:text-lg md:text-xl text-[#A1A1A6] font-normal tracking-[-0.01em] leading-snug max-w-md">
                   {slide.subtext}
                 </p>
 
